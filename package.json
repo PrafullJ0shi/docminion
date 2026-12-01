@@ -4,5 +4,8 @@
   "private": true,
   "description": "An OpenMinion 0.1 documentation assistant. Tools first, a model when a key exists.",
   "license": "MIT",
-  "scripts": { "start": "node scripts/serve.js" }
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "python3 -m unittest tests/test_tools.py"
+  }
 }
