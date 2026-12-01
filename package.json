@@ -1,0 +1,8 @@
+{
+  "name": "docminion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An OpenMinion 0.1 documentation assistant. Tools first, a model when a key exists.",
+  "license": "MIT",
+  "scripts": { "start": "node scripts/serve.js" }
+}

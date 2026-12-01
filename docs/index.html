@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>docminion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>docminion</h1>
+    <p class="lead">A documentation assistant built with the OpenMinion 0.1 Python SDK. It answers setup questions by reading a local knowledge folder through two tools, inside an explicit session. This page describes the workflow. It does not call a model.</p>
+
+    <h2>The workflow</h2>
+    <ol>
+      <li>Ask a question about setup, providers, or the knowledge notes.</li>
+      <li>The agent should call <code>list_docs</code>, then <code>read_doc</code> on the relevant file, and answer from that text.</li>
+      <li>Reuse the same <code>session_id</code> for a follow-up.</li>
+    </ol>
+
+    <h2>What this run actually did</h2>
+    <p>The tools are unit-tested without a model (2 passed). An official echo-provider SDK run on 1 December 2026 returned a session id and echoed the prompt. Official docs say echo cannot prove model-selected tool use; that matched the recording in <code>docs/data/echo-run.json</code>.</p>
+    <p>A Cortensor Portal run was not recorded. If a free key appears, put it at <code>/workspace/secrets/cortensor_api_key</code> or in <code>CORTENSOR_API_KEY</code>, then follow <code>docs/KEY.md</code>. Official rules say Portal is optional while access is limited.</p>
+
+    <h2>Findings</h2>
+    <p>The building-block notes — what worked, what did not, and three pieces of product feedback — are in <a href="https://github.com/PrafullJ0shi/docminion/blob/main/docs/FINDINGS.md">docs/FINDINGS.md</a>.</p>
+  </main>
+</body>
+</html>
